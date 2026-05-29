@@ -1,0 +1,70 @@
+Yamini Kandrekula
+Greater Hyderabad Area India | https://www.linkedin.com/in/yaminik1
+Summary
+Senior software engineer with 6+ years of experience designing and building scalable, event-driven full-stack applications using 
+TypeScript, Node.js, React, and AWS serverless architectures. Specializes in integrating AI and LLM APIs through prompt engineering 
+and n8n workflow automation to enhance system capabilities. Proven track record of delivering high-performance RESTful APIs and 
+cloud-native solutions aligned with business goals.
+Work Experience
+Applaud | Senior Software Engineer Nov 2024 - Present
+• Designed and implemented serverless architectures using AWS Lambda, S3, EventBridge, and Firehose
+• Built event-driven workflows enabling scalable and decoupled system design
+• Developed and optimized REST APIs using Node.js and TypeScript
+• Implemented cloud-native patterns improving system scalability and operational efficiency
+• Reduced manual processing by automating event-based data flows using Python scripts
+• Collaborated with product teams to design cloud solutions aligned with business goals and integrated OpenAI models to enhance 
+features
+LTIMindtree | Senior Software Engineer Jun 2021 - Oct 2024
+• Led development of scalable full-stack applications incorporating AI/LLM-based application development using React, Node.js, and 
+TypeScript
+• Designed modular REST APIs backed by SQL and vector databases, improving system reliability and maintainability
+• Optimized frontend performance using code-splitting and lazy loading techniques
+• Mentored junior developers and conducted code reviews to maintain quality standards
+• Worked closely with stakeholders to translate business requirements into technical architecture
+• Contributed to AI agent-based workflows using LangChain to optimize orchestration and reduce system latency
+Cognizant | Program analyst Dec 2019 - Jun 2021
+• Designed and developed full-stack applications using React, Node.js, and MongoDB
+• Built scalable RESTful APIs supporting business-critical workflows
+• Improved API response times through query optimization and efficient schema design
+• Implemented authentication using JWT and role-based access control
+• Collaborated with cross-functional teams to deliver features in Agile sprints
+• Contributed to performance improvements and production bug resolution
+log.os GmbH & Co. KG | Software Engineer Mar 2019 - Sep 2019
+• Built responsive web applications using React and modern SCSS frameworks
+• Developed REST APIs using Node.js and Express
+• Integrated MongoDB for data persistence and optimized basic queries
+• Assisted in debugging production issues and improving UI performance
+• Collaborated with senior engineers in Agile development cycles
+Education
+Anil Neerukonda Institute Of Technology & Sciences | Bachelor of Technology, Computer Science Jan 2016 - Dec 2019
+Skills
+• Programming Languages: JavaScript, TypeScript, Python, SQL
+• AI & Machine Learning: Prompt Engineering, LLM API Integration, AI/LLM-based Application Development, OpenAI-
+, LangChain, RAG, Embeddings
+• Databases & Data Management: MongoDB, Vector Databases
+• Development Tools & Automation: Amazon Web Services (AWS), GitHub Copilot, Webhook-based Automation, n8n Workflow 
+Automation, Software Deployment
+• Frontend & APIs: React.js, React Hooks, scss, REST APIs, GraphQL, JSON
+• Software Development Practices: Problem Solving, Agile Software Development, Algorithms, Debugging, Code Review
+Projects
+Agentic RAG System for Real-Time Market Intelligence (LLM + Multi-Agent)
+• Built a multi-agent AI system that ingests real-time data (news, signals, APIs) and generates contextual insights.
+• ·Designed a RAG architecture using embeddings and vector retrieval for accurate information grounding
+• ·Implemented agent workflows for data ingestion → retrieval → reasoning → summarization
+• ·Integrated external APIs for real-time data ingestion (news, market signals) to ensure up-to-date outputs
+• ·Reduced hallucinations and improved response accuracy through prompt engineering, retrieval optimization, and context tuning
+• ·Designed evaluation strategies for accuracy, relevance, and consistency to ensure reliable AI outputs
+Serverless Event Processing System (AWS)
+• ·Designed event-driven pipelines using Lambda + EventBridge
+• ·Reduced infra cost by ~45% with serverless architecture
+• · Built scalable ingestion pipeline using S3 + Firehose
+• · Implemented rate limiting and caching
+Achievements
+• Designed and implemented LLM evaluation and prompt optimization strategies, reducing hallucinations and improving response 
+consistency in production systems.
+• Built and deployed multi-agent AI systems automating complex workflows, reducing manual effort by over 50%
+• Developed RAG-based pipelines integrating vector retrieval with LLMs, significantly improving contextual accuracy
+• Architected event-driven distributed systems, improving scalability by 60% and reducing infrastructure costs by ~45%
+• Built secure and maintainable backend architectures using Node.js, Express.js, MongoDB, JWT authentication, and RBAC 
+authorization mechanisms
+• Recognized with multiple awards (Spot, GRACIAS) for high-impact engineering contributions.
